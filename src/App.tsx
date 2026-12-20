@@ -1,3 +1,3 @@
 export default function App() {
-  return <main>webspatial-demo</main>
+  return <main>webspatial-demo</main>;
 }
