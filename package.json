@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "bun index.html",
+    "dev": "bun serve.ts",
     "build": "rm -rf dist && bun build --outdir=dist --production --splitting --sourcemap=linked --public-path=/ index.html && cp -r public/icons dist/icons",
     "typecheck": "bun check"
   },
