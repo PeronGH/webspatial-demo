@@ -1,0 +1,21 @@
+{
+  "name": "webspatial-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun index.html",
+    "build": "rm -rf dist && bun build --outdir=dist --production --splitting --sourcemap=linked --public-path=/ index.html && cp -r public/icons dist/icons",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@webspatial/core-sdk": "^2.0.0",
+    "@webspatial/react-sdk": "^2.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2"
+  }
+}
